@@ -87,11 +87,6 @@ Flutter • Dart • BLoC • Firebase • REST APIs • Shared Preferences • 
 
 ---
 
-### 🏆 GitHub Trophies
-![trophy](https://github-profile-trophy.vercel.app/?username=zoomezia&theme=onedark&column=7)
-
----
-
 ### 💡 Dev Quote
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
