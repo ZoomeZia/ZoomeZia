@@ -1,5 +1,5 @@
 <!-- Animated Typing Intro -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Ahmed+Mamdouh;Flutter+Developer+%7C+Mobile+Engineer;Cross+Platform+Enthusiast+%7C+Open+Source+Contributor;Always+Learning+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Ahmed+Mamdouh;Flutter+Developer+%7C+Software+Engineer;Cross+Platform+Enthusiast+%7C+Open+Source+Contributor;Always+Learning+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 ---
 
@@ -96,3 +96,9 @@ Flutter • Dart • BLoC • Firebase • REST APIs • Shared Preferences • 
 ![Profile Views](https://komarev.com/ghpvc/?username=zoomezia&color=blueviolet)
 ![Followers](https://img.shields.io/github/followers/zoomezia?label=Followers&style=social)
 ![Stars](https://img.shields.io/github/stars/zoomezia?label=Stars&style=social)
+
+---
+
+<p align="center">
+  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="1200" alt="Coding with coffee"/>
+</p>
