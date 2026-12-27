@@ -1,104 +1,72 @@
-<!-- Animated Typing Intro -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Ahmed+Mamdouh;Flutter+Developer+%7C+Software+Engineer;Cross+Platform+Enthusiast+%7C+Open+Source+Contributor;Always+Learning+%F0%9F%9A%80)](https://git.io/typing-svg)
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg"><source media="(max-width: 500px)" srcset="assets/header-phone-light.svg"><img src="assets/header-light.svg" width="846" alt="Ahmed Mamdouh Azme, Flutter Developer and Full-Stack Software Engineer. The drawing shows a product taken apart into app, backend, database and releases."></picture>
 
----
+I build mobile and web apps with Flutter, and the backend, database and releases behind them. Based in Ras Al Khaimah, UAE.
 
-<!-- Coding GIF -->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500" />
-</p>
+**Three products are live.**
 
----
+<a href="#-steelvision"><img src="assets/steelvision-icon.svg" width="22" align="absmiddle" alt="SteelVision icon"></a>&nbsp; **SteelVision**, founded and built by me alone. In daily use.<br><a href="https://apps.apple.com/app/id6783373365"><img src="assets/storloop-icon.png" width="22" align="absmiddle" alt="StorLoop icon"></a>&nbsp; **[StorLoop](https://apps.apple.com/app/id6783373365)**, a booking app. App Store and Google Play.<br><a href="https://apps.apple.com/app/id6759008664"><img src="assets/deal-icon.png" width="22" align="absmiddle" alt="Deal icon"></a>&nbsp; **[Deal](https://apps.apple.com/app/id6759008664)**, a real estate app. App Store and Google Play.
 
-### 🚀 About Me
-I’m a passionate **Flutter Developer** from Egypt 🇪🇬 with a strong focus on building scalable, cross-platform mobile apps.  
-I love turning ideas into high-quality digital products and contributing to open-source projects that make an impact.  
+<a href="mailto:ahmed.mamdouh.azme@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="Email me"></picture></a>&nbsp; <a href="https://www.linkedin.com/in/zoomezia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn"></picture></a>
 
-- 📱 Currently building: **Deal – Real Estate Mobile App** (Flutter, Firebase, REST APIs, BLoC, Clean Arch)  
-- 🤝 Open to collaborations in **Flutter, Dart & Firebase projects**  
-- 🌱 Exploring **state management, clean architecture & app scalability**  
-- 🧩 Interested in **UI/UX design** and seamless user experiences  
-- 🎯 Goal: Grow as a **full-stack mobile engineer** and share knowledge with the community  
-- 📫 Reach me at: **ahmed.mamdouh.azme@gmail.com**
+<br>
 
----
+## <a href="#-steelvision"><img src="assets/steelvision-icon.svg" width="34" align="absmiddle" alt="SteelVision app icon"></a> SteelVision
 
-### 🌐 Connect with Me
-<p align="center">
-  <a href="https://linkedin.com/in/zoomezia" target="_blank"><img src="https://img.shields.io/badge/-Ahmed%20Mamdouh-blue?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-  <a href="https://fb.com/zoomezia.profile" target="_blank"><img src="https://img.shields.io/badge/-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://instagram.com/zoomezia" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
+**Software to manage production in steel fabrication, offered as a monthly subscription.** Its first customer uses it every day. I do all of it: requirements, design, app, backend, database, tests, releases and support.
 
----
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="assets/steelvision-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/steelvision-phone-dark.svg"><source media="(max-width: 500px)" srcset="assets/steelvision-phone-light.svg"><img src="assets/steelvision-light.svg" width="846" alt="Schematic drawing: a steel piece moves through assembly, QC, welding, cleaning and final QC. Each step is recorded. A piece that fails QC goes back for rework."></picture>
 
-### 🛠️ Languages & Tools
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/> 
-</p>
+Work is imported from Excel and split into pieces. SteelVision follows each piece through these five steps. It records who did the work, how long it took, and whether it passed quality control (QC). A piece that fails goes back for rework.
 
----
+- **Web and Android app** in Flutter, with BLoC and Cubit. Dashboards, daily goals, shift reports, rankings, timesheets, push notifications, PDF and Excel export.
+- **11 user roles.** The server enforces permissions, and each company sees only its own data.
+- **300+ type-safe API methods** on Serverpod, in Clean Architecture. Optimized PostgreSQL queries and pre-computed data keep reports fast as data grows.
+- **Unit, widget and integration tests** run in GitHub Actions. Releases use Docker, versioned migrations and rollback plans, with Sentry monitoring.
+- **In development:** an AI assistant on the Claude API that answers managers' questions about production data, within their permissions.
 
-### 🌟 Featured Project
+SteelVision is a private product, so there is no public link.
 
-#### 📱 Deal – Real Estate Mobile Application
-A modern **real estate platform** built with **Flutter** that provides users with seamless property browsing, advanced filtering, and a smooth, secure cross-platform experience.
+<br>
 
-🔑 *This project is private, but here’s what I built:*  
+## <a href="https://apps.apple.com/app/id6783373365"><img src="assets/storloop-icon.png" width="34" align="absmiddle" alt="StorLoop app icon"></a> StorLoop
 
-- ⚡ **State Management:** Implemented with **BLoC** for scalable and maintainable code  
-- 🌐 **API Integration:** Consumed a custom **RESTful API** for property listings and user data  
-- 🔥 **Firebase Integration:** Authentication, Firestore, and push notifications  
-- 🔑 **Authentication Methods:** Email & Password, Google, Facebook, Apple  
-- 🏗 **Clean Architecture:** Applied layered architecture for modularity & testability  
-- 🌍 **Localization:** Multi-language support for global accessibility  
-- 📦 **Dependency Injection:** Managed dependencies cleanly with DI  
-- 💾 **Local Storage:** Used **Shared Preferences** for persistence + **secure storage** for sensitive data  
-- 🖼 **User Profile Features:** Upload & update profile images, manage account settings  
-- 🎨 **UI/UX Design:** Built a polished and intuitive experience using **modern design patterns**  
+**One app to book parking, storage and pet care.** Built with Flutter, Riverpod, Clean Architecture and REST APIs.
 
-🚀 **Tech Stack:**  
-Flutter • Dart • BLoC • Firebase • REST APIs • Shared Preferences • Secure Storage • Clean Architecture • Dependency Injection • Localization • Figma (UI/UX)  
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="assets/storloop-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/storloop-phone-dark.svg"><source media="(max-width: 500px)" srcset="assets/storloop-phone-light.svg"><img src="assets/storloop-light.svg" width="846" alt="Schematic drawing: parking, storage and pet care. Each one has its own booking, check-in and check-out."></picture>
 
----
+Each service has its own booking, check-in and check-out, with normal and extra time. Users search on a map, pay with saved cards, check in with a QR ticket and message the provider in real time. Hosts manage listings, earnings and withdrawals.
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zoomezia&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zoomezia&theme=tokyonight" alt="GitHub Streak" height="180"/>
-</p>
+<a href="https://apps.apple.com/app/id6783373365"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-app-store-dark.svg"><img src="assets/button-app-store-light.svg" alt="StorLoop on the App Store"></picture></a>&nbsp; <a href="https://play.google.com/store/apps/details?id=com.storloop.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-google-play-dark.svg"><img src="assets/button-google-play-light.svg" alt="StorLoop on Google Play"></picture></a>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=zoomezia&show_icons=true&layout=compact&theme=tokyonight" alt="Top Languages" height="150"/>
-</p>
+<br>
 
----
+## <a href="https://apps.apple.com/app/id6759008664"><img src="assets/deal-icon.png" width="34" align="absmiddle" alt="Deal app icon"></a> Deal
 
-### 📈 Contribution Graph
-![Ahmed's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=zoomezia&theme=tokyo-night)
+**Real estate app for buyers, sellers and agents.** Built with Flutter, BLoC, Firebase and REST APIs.
 
----
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="assets/deal-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/deal-phone-dark.svg"><source media="(max-width: 500px)" srcset="assets/deal-phone-light.svg"><img src="assets/deal-light.svg" width="846" alt="Schematic drawing: a neighbourhood of buildings, a search area around a location, and one property found in it."></picture>
 
-### 💡 Dev Quote
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Users search listings with filters and get suggestions based on location. The app is fully localized in Arabic, right to left. Lazy loading and image caching keep it fast.
 
----
+<a href="https://apps.apple.com/app/id6759008664"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-app-store-dark.svg"><img src="assets/button-app-store-light.svg" alt="Deal on the App Store"></picture></a>&nbsp; <a href="https://play.google.com/store/apps/details?id=com.deal.realstate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-google-play-dark.svg"><img src="assets/button-google-play-light.svg" alt="Deal on Google Play"></picture></a>
 
-### 🔗 Profile Insights
-![Profile Views](https://komarev.com/ghpvc/?username=zoomezia&color=blueviolet)
-![Followers](https://img.shields.io/github/followers/zoomezia?label=Followers&style=social)
-![Stars](https://img.shields.io/github/stars/zoomezia?label=Stars&style=social)
+<br>
 
----
+## Work with me
 
-<p align="center">
-  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="1200" alt="Coding with coffee"/>
-</p>
+Hiring, or need an app built? Write to [ahmed.mamdouh.azme@gmail.com](mailto:ahmed.mamdouh.azme@gmail.com) in English or Arabic. My code is private, but I am happy to explain how any of it works.
+
+<a href="mailto:ahmed.mamdouh.azme@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" alt="Email me"></picture></a>&nbsp; <a href="https://www.linkedin.com/in/zoomezia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" alt="LinkedIn"></picture></a>
+
+<br>
+
+<details>
+<summary><b>Experience, education and full tool list</b></summary>
+
+&nbsp;
+
+**Founder and Software Engineer, SteelVision.** May 2026 to present.<br>**Freelance Flutter Developer, UAE.** March 2025 to present.<br>**Flutter Developer, 49Hub app.** October to December 2025, in a development team.<br>**BSc Computer Science, October 6 University.** 2023, grade Very Good.
+
+**Mobile and web:** Flutter, Dart, iOS, Android, Flutter Web, responsive UI, Arabic RTL, HTML, CSS, JavaScript<br>**State and architecture:** BLoC, Cubit, Riverpod, Clean Architecture, MVVM, get_it, go_router<br>**Backend:** Serverpod, PostgreSQL, SQL, Redis, REST, Firebase, FCM, payments, authentication, maps, Claude API<br>**Data:** Hive, Secure Storage, Freezed, Excel and PDF export<br>**Testing and DevOps:** unit, widget and integration tests, Git, GitHub Actions, Docker, Nginx, Sentry<br>**Design:** Figma
+
+</details>
